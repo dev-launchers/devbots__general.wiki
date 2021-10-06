@@ -1,6 +1,7 @@
 # Bot Part Slots
 ## Core
 The core of the bot, containing the body and face. All other parts are placed onto the core. Contains the bot's name, rank, and general identity.
+<br>
 <img src="https://github.com/dev-launchers/devbots__general/blob/Bot-Parts/art/Bot%20Parts/Head/Fox%20Mask.png" width="200"/>
 ## Top
 The top of the bot, often contains weapons or air-based mobility.
