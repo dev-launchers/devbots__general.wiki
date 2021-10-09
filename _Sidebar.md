@@ -1,8 +1,8 @@
 ## [[Home|home]]
 # Management 📝
 Organizational resources for working on the project.<br>
-[Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
-[Task Board](https://github.com/dev-launchers/devbots__general/projects/2)
+- [Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
+- [Task Board](https://github.com/dev-launchers/devbots__general/projects/2)
 # Game 🎮
 Comprehensive information for all game topics!<br>
 ## Start Here
