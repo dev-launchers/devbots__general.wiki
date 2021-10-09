@@ -36,7 +36,7 @@ Please take a quick look through them and refer back when questions occur!
 - Make sure your commit messages are descriptive, and in the present tense (per convention)
     - Example (using active voice)
     ```
-      // Very Bad:
+      // Bad:
       I created a card component and added the rainbow as well as updated the image size
 
       // Good:
