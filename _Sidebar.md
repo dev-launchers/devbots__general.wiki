@@ -6,6 +6,7 @@ Organizational resources for working on the project.<br>
 # Game 🎮
 Comprehensive information for all game topics!<br>
 ## Start Here 🎯
+- [[Contribution Guide|Contribution]]
 - [[Onboarding Guide|Onboarding]]
 - [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit)
 ## Systems
