@@ -24,6 +24,9 @@ Before you start contributing, you're going to need a few things:
 ### We use the [Code Conventions](https://docs.google.com/document/d/1-eUWZ0lWREFu5iH-ggofwnixDDQqalOoT4Yc0NpWR3k/edit#) from [Unity Open Project 1](https://github.com/UnityTechnologies/open-project-1)
 **Please take a quick look through them and refer back to them when questions occur!**
 <br>
+
+<br>
+
 ## Commits, Branches, and Pull Requests
 - Before starting anything, make sure you:
     - ```bash
