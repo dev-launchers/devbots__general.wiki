@@ -61,4 +61,4 @@ Please take a quick look through them and refer back when questions occur!
         - It would be wise to add a new feature
         - Or, something is missing or confusing
 
-*(Template credit: Mohammed Maqbol Enjoy2Live)*
+*Template credit: [Enjoy2Live](https://github.com/Enjoy2Live)*
