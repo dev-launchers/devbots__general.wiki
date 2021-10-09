@@ -52,7 +52,7 @@ Please take a quick look through them and refer back when questions occur!
     - Give a summary of all the changes you've made
     - Explain the purpose for any new structures or systems you've created
     - Make a note of any other affected scripts or functionality
-    - An example from the DevLaunchers Discord Bot Team is at [#101](https://github.com/dev-launchers-sandbox/project__discord-bot/pull/101)
+    - An example from the [Dev Launchers Discord Bot Team](https://devlaunchers.org/projects/discord-bot) is at [#101](https://github.com/dev-launchers-sandbox/project__discord-bot/pull/101)
     - The destination branch should be **main**
 - During a PR:
     - You may be asked questions about what certain things do
