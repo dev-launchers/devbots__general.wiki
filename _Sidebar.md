@@ -8,17 +8,18 @@ Comprehensive information for all game topics.<br>
 ## Start Here 🎯
 - [[Onboarding Guide|Onboarding]]
 - [[General Contribution Guide|General Contribution]]
+- [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit)
+<br><br>
 For Developers
   - [[Code Contribution Guide|Code Contribution]]
   - [[Unity Getting Started|Unity]]
-- [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit)
-## Systems
+## Systems 🕹️
 Game code explained. By programmers.<br>
-## Game Design
+## Game Design 🎲
 Game planning and design information. By designers.<br>
 - [[Bot Part Compendium]]
 - [[Bot Part Concepts]]
-## Backend & Blockchain
+## Backend & Blockchain 🌐
 Data systems explained. By programmers.<br>
 # Brand 🤖
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
