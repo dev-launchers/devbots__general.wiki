@@ -1,1 +1,1 @@
-## [Encyclopedia of Bot Parts containing rarities](https://docs.google.com/document/d/1FGxWv_wBXFEelpdqKAZmQ6optM20HTRHiys3dsgfktA/edit)
+## [Encyclopedia of Bot Parts](https://docs.google.com/document/d/1FGxWv_wBXFEelpdqKAZmQ6optM20HTRHiys3dsgfktA/edit)
