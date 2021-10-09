@@ -4,7 +4,7 @@ You can use the navigation bar on the right to find the content you're looking f
 
 Whenever you contribute new content to the project, please create documentation in the **WIP** section! Once it is approved, please move it near relevant information. 
 
-For new members, please check out our [Contribution Guide]. For new developers, please read the standards we use for our code: [Code Conventions](https://docs.google.com/document/d/1-eUWZ0lWREFu5iH-ggofwnixDDQqalOoT4Yc0NpWR3k/edit#) (borrowed from Unity Open Project #1)
+For new members, please check out our [[Contribution Guide]]. For new developers, please read the standards we use for our code: [Code Conventions](https://docs.google.com/document/d/1-eUWZ0lWREFu5iH-ggofwnixDDQqalOoT4Yc0NpWR3k/edit#) (borrowed from Unity Open Project #1)
  
 
 If you see any errors, please [create an issue!](https://github.com/dev-launchers/devbots__general/issues)
