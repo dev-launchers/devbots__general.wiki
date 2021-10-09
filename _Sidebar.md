@@ -14,6 +14,7 @@ For Developers
   - [[Code Contribution Guide|Code Contribution]]
   - [[Unity Getting Started|Unity]]
 ## Systems 🕹️
+- [[Bot Part]]
 Game code explained. By programmers.<br>
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
