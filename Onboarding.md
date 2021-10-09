@@ -1,5 +1,5 @@
 # Welcome to DevBots!
 
-Contribution Guide
+Where to start:
 
-Style Guide
+Now go check out our Contribution Guide & Code Style Guide!
