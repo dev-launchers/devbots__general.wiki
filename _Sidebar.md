@@ -12,12 +12,15 @@ Comprehensive information for all game topics.<br>
 - [[Unity Getting Started|Unity]]
 - [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit)
 ## Systems
-Game systems explained. By programmers.<br>
+Game code explained. By programmers.<br>
 ## Game Design
-Game planning information. By designers.<br>
+Game planning and design information. By designers.<br>
+- [[Bot Part Compendium]]
+- [[Bot Part Concepts]]
 ## Backend & Blockchain
 Data systems explained. By programmers.<br>
 # Brand 🤖
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
 - [Brand Book](https://docs.google.com/document/d/1Qo-Z8Wf5e50lH1gIWwphuxi2KKcL0qz3oiJAMrIxcWQ/edit)
 # WIP 👷
+- [[Bot Part Modes]]
