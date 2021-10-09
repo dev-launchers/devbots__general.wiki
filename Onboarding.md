@@ -1,5 +1,3 @@
 # Welcome to DevBots!
 
-Where to start:
-
-Now go check out our Contribution Guide & Code Style Guide!
+## For the time being, please read our [[General Contribution Guide]] and if applicable, [[Code Contribution Guide|Code Contribution]]!
