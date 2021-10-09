@@ -28,7 +28,7 @@ Please take a quick look through them and refer back when questions occur!
 ## Commits, Branches, and Pull Requests
 - Before starting anything, make sure you:
     - ```bash
-      git checkout master
+      git checkout main
       git pull
       git checkout -b "branch-name"
       ```
