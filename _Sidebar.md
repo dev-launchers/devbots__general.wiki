@@ -1,19 +1,19 @@
 ## [[Home|home]]
 # Management 📝
-Organizational resources for working on the project.
+Organizational resources for working on the project.<br>
 [Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
 [Task Board](https://github.com/dev-launchers/devbots__general/projects/2)
 # Game 🎮
-Comprehensive information for all game topics!
+Comprehensive information for all game topics!<br>
 ## Start Here
 - [[Onboarding Guide|Onboarding]]
 - [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit)
 ## Systems
-Game systems explained. By programmers.
+Game systems explained. By programmers.<br>
 ## Game Design
-Game planning information. By designers.
+Game planning information. By designers.<br>
 ## Backend & Blockchain
-Data systems explained. By programmers.
+Data systems explained. By programmers.<br>
 # Brand 🤖
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
 - [Brand Book](https://docs.google.com/document/d/1Qo-Z8Wf5e50lH1gIWwphuxi2KKcL0qz3oiJAMrIxcWQ/edit)
