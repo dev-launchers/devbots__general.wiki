@@ -1,11 +1,5 @@
 ## [[Home|home]]
-# Management 📝
-Organizational resources for working on the project.<br>
-- [Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
-- [Task Board](https://github.com/dev-launchers/devbots__general/projects/2)
-# Game 🎮
-Comprehensive information for all game topics.<br>
-## Start Here 🎯
+# Start Here 🎯
 - [[Onboarding Guide|Onboarding]]
 - [[General Contribution Guide|General Contribution]]
 - [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit)
@@ -13,7 +7,13 @@ Comprehensive information for all game topics.<br>
 For Developers
   - [[Code Contribution Guide|Code Contribution]]
   - [[Unity Getting Started|Unity]]
-## Systems 🕹️
+# Management 📝
+Organizational resources for working on the project.<br>
+- [Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
+- [Task Board](https://github.com/dev-launchers/devbots__general/projects/2)
+# Game 🎮
+Comprehensive information for all game topics.<br>
+## Gameplay Systems 🕹️
 Game code explained. By programmers.<br>
 - [[Bot Part]]
 ## Game Design 🎲
