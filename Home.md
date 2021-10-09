@@ -1,6 +1,6 @@
 # Welcome to the DevBots wiki!
 
-You can use the navigation bar on the right to find the content you're looking for. If it's not there, please ask where it is and consider adding it if it hasn't been added!
+You can use the navigation bar on the right to find the content you're looking for. If you can't find something, please ask where it is and consider adding it if it hasn't been added!
 
 Whenever you contribute new content to the project and it is approved, please add any needed documentation! (If the content is there but in italics, remove the formatting, as now it's implemented!)
 
