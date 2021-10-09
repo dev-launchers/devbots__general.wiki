@@ -5,8 +5,8 @@ You can use the navigation bar on the right to find the content you're looking f
 Whenever you contribute new content to the project, please create documentation in the **WIP 👷** section! Once it is approved, please move it near relevant information. 
 
 For new members, take a look at **Start Here 🎯**.
-Start with our [[General Contribution Guide]].
-For new developers, please read our [[Code Contribution Guide|Code Contribution]] as well!
+Start with our [[General Contribution Guide]].<br>
+For new developers, please read our [[Code Contribution Guide|Code Contribution]] as well!<br>
 If there are any questions, please let us know so we help you out and improve our guide!
  
 
