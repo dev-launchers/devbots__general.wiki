@@ -15,6 +15,8 @@ Comprehensive information for all game topics.<br>
 ## Gameplay Systems 🕹️
 Game code explained. By programmers.<br>
 - [[Bot Part]]
+  - Top Parts
+  -   [[Gumball Launcher]] 
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
 - [[Bot Part Compendium]]
@@ -27,4 +29,3 @@ Data systems explained. By programmers.<br>
 # WIP 👷
 - [[Bot Part Modes]]
 - [[NEW MEMBERS HERE!|Onboarding]]
-- [[Gumball Launcher]]
