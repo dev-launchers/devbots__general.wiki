@@ -1,8 +1,11 @@
 # Welcome to the DevBots wiki!
 
-You can use the navigation bar on the right to find the content you're looking for. If you can't find something, please ask where it is and consider adding it if it hasn't been added!
+You can use the navigation bar on the right to find the content you're looking for. If you can't find something, please ask where it is and consider adding it to **WIP** if it hasn't been added!
 
-Whenever you contribute new content to the project and it is approved, please add any needed documentation! (If the content is there but in _italics_, remove the formatting, as now it's implemented!)
+Whenever you contribute new content to the project, please create documentation in **WIP**! Once it is approved, please move it to the proper location!
+
+For new members, please check out our [Contribution Guide]. For new developers, please read the standards we use for our code: [Code Conventions](https://docs.google.com/document/d/1-eUWZ0lWREFu5iH-ggofwnixDDQqalOoT4Yc0NpWR3k/edit#) (borrowed from Unity Open Project #1)
+ 
 
 If you see any errors, please [create an issue!](https://github.com/dev-launchers/devbots__general/issues)
 
