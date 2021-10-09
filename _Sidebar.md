@@ -8,6 +8,7 @@ Organizational resources for working on the project.
 - [[Onboarding Guide|Onboarding]]
 - [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit)
 # Systems
+# Game Design
 Game systems explained. For programmers.
 ## Brand 🤖
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
