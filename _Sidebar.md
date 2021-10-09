@@ -26,4 +26,5 @@ Data systems explained. By programmers.<br>
 - [Brand Book](https://docs.google.com/document/d/1Qo-Z8Wf5e50lH1gIWwphuxi2KKcL0qz3oiJAMrIxcWQ/edit)
 # WIP 👷
 - [[Bot Part Modes]]
-- [[Onboarding Guide|Onboarding]]
+- [[NEW MEMBERS HERE!|Onboarding]]
+- [[Gumball Launcher]]
