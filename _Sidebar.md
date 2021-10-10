@@ -5,7 +5,6 @@
 <br><br>
 For Developers
   - [[Code Contribution Guide|Code Contribution]]
-  - [[Unity Getting Started|Unity]]
 # Management 📝
 Organizational resources for working on the project.<br>
 - [Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
@@ -31,4 +30,5 @@ Data systems explained. By programmers.<br>
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
 - [Brand Book](https://docs.google.com/document/d/1Qo-Z8Wf5e50lH1gIWwphuxi2KKcL0qz3oiJAMrIxcWQ/edit)
 # WIP 👷
+- [[Unity Getting Started|Unity]]
 - [[Bot Part Modes]]
