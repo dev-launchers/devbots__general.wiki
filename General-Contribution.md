@@ -1,7 +1,7 @@
 # Guide for Contributors of All Kinds!
 
 Your **Task Workflow** will look like this:
-- Choose (or continue) a task
+- Choose a task
 - Add your name and task to our [project board](https://github.com/dev-launchers/devbots__general/projects/2)
 - Create documentation as you go
 - Submit your work
