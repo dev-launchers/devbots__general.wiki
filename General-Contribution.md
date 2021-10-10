@@ -8,7 +8,7 @@ Your **Task Workflow** will look like this:
 - Make any needed changes and resubmit
 
 ## Getting a Task
-If you would like to find your next (or first!) task on the project, head over to [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit) to check out our desired end goals. We use these goals to define our final product, and all of our work goes towards achieving them. From there, select a task based on a story, or even a small portion of a task if you'd like a limited scope.
+If you would like to find your next (or first!) task on the project, head over to [[User Stories]] to check out our desired end goals. We use these goals to define our final product, and all of our work goes towards achieving them. From there, select a task based on a story, or even a small portion of a task if you'd like a limited scope.
 
 
 ## Using The Project Board
