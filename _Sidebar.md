@@ -1,7 +1,7 @@
 ## [[Home|home]]
 # Start Here 🎯
 - [[General Contribution Guide|General Contribution]]
-- [User Stories](https://docs.google.com/document/d/16yv0EqzQXV-iCySb8RvvARUJenmtf1_3NeVWmepCJ7Y/edit)
+- [[User Stories]]
 <br><br>
 For Developers
   - [[Code Contribution Guide|Code Contribution]]
