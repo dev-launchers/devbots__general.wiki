@@ -16,7 +16,11 @@ Comprehensive information for all game topics.<br>
 Game code explained. By programmers.<br>
 - [[Bot Part]]
   - Top Parts
-  -   [[Gumball Launcher]] 
+    - [[Gumball Launcher]] 
+  - Back Parts
+  - Side Parts
+  - Bottom Parts
+- [[Bot Core]]
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
 - [[Bot Part Compendium]]
