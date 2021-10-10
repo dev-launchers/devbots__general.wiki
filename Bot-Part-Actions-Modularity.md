@@ -1,0 +1,1 @@
+Separating the bot part actions into their own modular functions
