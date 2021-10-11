@@ -48,6 +48,7 @@ Please take a quick look through them and refer back when questions occur!
 - Create a new branch for each new feature you add.
 - You can create a pull request (commonly referred to as "PR") by clicking a little notice when you visit the repository that includes "merge changes"
 - When creating a PR:
+    - First check that your code passes [[our tests|Testing]]!
     - Create a page in **WIP 👷**.
     - Give a summary of all the changes you've made
     - Explain the purpose for any new structures or systems you've created
