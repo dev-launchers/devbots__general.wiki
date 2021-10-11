@@ -34,3 +34,4 @@ Data systems explained. By programmers.<br>
 - [[Bot Part Modes]]
 - [[Bot Part Actions Modularity]]
 - [Testing](https://github.com/dev-launchers/devbots__general/wiki/testing)
+  - [DevBots] Test Plan](https://docs.google.com/document/d/153wdFqRiuwYi9X6sLk7iRDwcx6R_pK2sRJeFo-oSRJ8/edit?usp=sharing)
