@@ -29,9 +29,10 @@ Data systems explained. By programmers.<br>
 # Brand 🤖
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
 - [Brand Book](https://docs.google.com/document/d/1Qo-Z8Wf5e50lH1gIWwphuxi2KKcL0qz3oiJAMrIxcWQ/edit)
+# Testing 🧪
+Test Development
+- [DevBots Test Plan](https://docs.google.com/document/d/153wdFqRiuwYi9X6sLk7iRDwcx6R_pK2sRJeFo-oSRJ8/edit?usp=sharing)
 # WIP 👷
 - [[Unity Getting Started|Unity]]
 - [[Bot Part Modes]]
 - [[Bot Part Actions Modularity]]
-- [[Testing]]
-  - [DevBots Test Plan](https://docs.google.com/document/d/153wdFqRiuwYi9X6sLk7iRDwcx6R_pK2sRJeFo-oSRJ8/edit?usp=sharing)
