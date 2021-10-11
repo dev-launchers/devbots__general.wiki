@@ -30,7 +30,7 @@ Data systems explained. By programmers.<br>
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
 - [Brand Book](https://docs.google.com/document/d/1Qo-Z8Wf5e50lH1gIWwphuxi2KKcL0qz3oiJAMrIxcWQ/edit)
 # Testing 🧪
-Test Development. By developers<br>
+Test Development. By programmers.<br>
 - [[Testing]]
 # WIP 👷
 - [[Unity Getting Started|Unity]]
