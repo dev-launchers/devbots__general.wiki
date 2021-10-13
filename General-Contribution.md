@@ -21,5 +21,5 @@ For reference on how to format your documentation, check out similar completed p
 _Note: The documentation is primarily meant to be read by the related role, so you can use technical terms where necessary. Keep pages to key details and usage!_
 
 ## Finishing Your Task!
-Once you've finished your task: make a pull request (PR), send a message in Discord, and once approved, move your page to where it belongs!
-You may be asked to make some changes before your work is approved: this is perfectly normal! Just make those fixes and send another message to get approved!
+Once you've finished your task: make a pull request (PR) if applicable, send a message in Discord, and once approved, move your page to where it belongs!
+You may be asked to make some changes before your work is approved: this is perfectly normal! Just make those fixes and send another message to get approved! Then, choose a new task and update the [project board](https://github.com/dev-launchers/devbots__general/projects/2)!
