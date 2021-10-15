@@ -38,4 +38,4 @@ Test Development. By programmers.<br>
 # WIP 👷
 - [[Unity Getting Started|Unity]]
 - [[Bot Part Modes]]
-- [Bot Part Actions Modularity]
+- [[Bot Part Actions Modularity]]
