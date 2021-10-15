@@ -30,7 +30,7 @@ Data systems explained. By programmers.<br>
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
 - [Brand Book](https://docs.google.com/document/d/1Qo-Z8Wf5e50lH1gIWwphuxi2KKcL0qz3oiJAMrIxcWQ/edit)
 # Artwork 
-- [Bot Part Tier List] (https://docs.google.com/document/d/1xkdJ9u6PYdNuM70W3Gk1kTcyq28D2-aI/edit?usp=sharing&ouid=113005336725889081113&rtpof=true&sd=true)
+- [Bot Part Tier List](https://docs.google.com/document/d/1xkdJ9u6PYdNuM70W3Gk1kTcyq28D2-aI/edit?usp=sharing&ouid=113005336725889081113&rtpof=true&sd=true)
 
 # Testing 🧪
 Test Development. By programmers.<br>
