@@ -36,3 +36,5 @@ Test Development. By programmers.<br>
 - [[Unity Getting Started|Unity]]
 - [[Bot Part Modes]]
 - [[Bot Part Actions Modularity]]
+#Artwork 
+- [Bot Part Tier List (https://docs.google.com/document/d/1xkdJ9u6PYdNuM70W3Gk1kTcyq28D2-aI/edit?usp=sharing&ouid=113005336725889081113&rtpof=true&sd=true)
