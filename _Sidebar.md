@@ -24,6 +24,7 @@ Game code explained. By programmers.<br>
 Game planning and design information. By designers.<br>
 - [[Bot Part Compendium]]
 - [[Bot Part Concepts]]
+  - [[Mutant Parts]]
 ## Backend & Blockchain 🌐
 Data systems explained. By programmers.<br>
 # Brand 🤖
