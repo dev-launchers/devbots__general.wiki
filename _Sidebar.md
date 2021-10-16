@@ -22,9 +22,10 @@ Game code explained. By programmers.<br>
 - [[Bot Core]]
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
-- [[Bot Part Compendium]]
-- [[Bot Part Concepts]]
-  - [[Mutant Parts]]
+- Bot Part
+  - [[Bot Part Compendium]]
+  - [[Mutations]]
+  - [[Bot Part Brainstorming]]
 ## Backend & Blockchain 🌐
 Data systems explained. By programmers.<br>
 # Brand 🤖
