@@ -47,9 +47,20 @@ Please take a quick look through them and refer back when questions occur!
     - Your commit message should look like a list of instructions
 - Create a new branch for each new feature you add.
 - You can create a pull request (commonly referred to as "PR") by clicking a little notice when you visit the repository that includes "merge changes"
+- Before creating a PR:
+    - Create a page in **WIP 👷**
+    - Check that your code passes [[our tests|Testing]]
+    - Merge main into your branch and resolve any merge conflicts
+    - ```bash
+      git checkout main
+      git pull
+      git checkout "branch-name"
+      git pull
+      git merge main
+      <You may need to resolve conflicts>
+      git push
+      ```
 - When creating a PR:
-    - First check that your code passes [[our tests|Testing]]!
-    - Create a page in **WIP 👷**.
     - Give a summary of all the changes you've made
     - Explain the purpose for any new structures or systems you've created
     - Make a note of any other affected scripts or functionality
