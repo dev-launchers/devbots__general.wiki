@@ -66,7 +66,10 @@ Please take a quick look through them and refer back when questions occur!
 - Once you're feeling confident on the project, you can help keep our main branch up the date with the latest additions.
 - **[Required reading if you're new to merging](https://git-scm.com/docs/git-merge)**
     - Reviewing other Devs' code can be a great way to improve your skills, and your generosity is invaluable to the project
-    - To review and approve a PR, start by switching to their branch and merging in main (This is purely local)
+    - To review and approve a PR, first click into the PR on GitHub
+      - Read the PR comments to familiarize yourself with the intended changes
+      - Check out "Files changed" and make sure nothing is breaking code conventions or has other errors
+    - Then, test their code out: switch to their branch and merge in main (This is purely local)
     - ```bash
       git checkout main
       git pull
