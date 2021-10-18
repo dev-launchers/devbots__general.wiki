@@ -1,12 +1,12 @@
 # HOW TO USE AUDIO SCRIPTS
 
 ### **MUSIC**
-1. Create a music scriptable object in the prefabs folder under
+> 1. Create a music scriptable object in the prefabs folder under
 scriptable object>>music
 
-2. Add this object under the array of scriptable music objects under the audio manager
+> 2. Add this object under the array of scriptable music objects under the audio manager
 
-3. To call from code, call the function, pass the name of the music as a string
+> 3. To call from code, call the function, pass the name of the music as a string
 
 ### **REACTIONARY SOUNDS**
 (UI clicks, Ca-ching sound, fanfares, sound effects)
