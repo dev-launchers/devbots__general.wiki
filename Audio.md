@@ -22,12 +22,11 @@ scriptable object>>Reactionary
 
 Add the required object in the object slot in the script
 
-If you are creating a sound that plays with an animation:
-	Call the function PlaySound() from the animation frame
-
 If you want to create the sound through a UI element:
-	Call the function PlaySound() from the event system
+	Call the function PlaySound() from the **event system**
 
+If you want to create the sound from the script:
+	Call the function PlaySound() 
 
 ***
 
