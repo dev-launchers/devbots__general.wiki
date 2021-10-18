@@ -42,13 +42,18 @@ Every bot part **can hold multiple sounds**.
 1. Create a Part Sound prefabs folder under
 scriptable object>>Bot Part Sound
 
+2. Add the BotPartAudio script to the BotPart prefab
+
+3. Add the required sound object in the object slot in the BotPartAudio script
+
+4. Set a name for each sound in the object array
+
 To call, one must use _botPartAudio.PlaySound(string sound_you_want_to_play);_ to play the sound. 
 You **do not need to put an argument** if there is only one sound.
 
 The sound is to be loaded as a serialized object of type PartScriptableObject onto the BotPartAudio script.
 
-You can also assign a string name to each sound locally onto the BotPart.
-Every sound must be named unless there is only a single sound.
+Every sound **must be named** unless there is only a single sound.
 
 This object will hold the **pitch** and **audio clip**.
 
