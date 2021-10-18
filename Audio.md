@@ -27,21 +27,25 @@ If you want to create the sound through a UI element:
 	Call the function PlaySound() from the event system
 
 ### **BOT PART SOUNDS**
+> For any sounds belonging to something that is a part of a bot
+
 Every bot has a BotAudioManager with the audio source.
-
 Every bot part prefab has a BotPartAudio script and the BotPart base script has a reference to this script on the object.
+Every bot part **can hold multiple sounds**. 
 
-Every bot part can hold multiple sounds. 
 
-To call, one must use botPartAudio.PlaySound(string sound_you_want_to_play); to play the sound. 
-You do not need to put an argument if there is only one sound.
+1. Create a botpartaudio prefabs folder under
+scriptable object>>Reactionary
+
+To call, one must use _botPartAudio.PlaySound(string sound_you_want_to_play);_ to play the sound. 
+You **do not need to put an argument** if there is only one sound.
 
 The sound is to be loaded as a serialized object of type PartScriptableObject onto the BotPartAudio script.
 
 You can also assign a string name to each sound locally onto the BotPart.
 Every sound must be named unless there is only a single sound.
 
-This object will hold the pitch and audio clip.
+This object will hold the **pitch **and **audio clip**.
 
 Why is the name local and not on the ScriptableObject?
 It's likely that the string references will need to be quickly referenced for testing and implementation.
