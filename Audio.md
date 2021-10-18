@@ -2,7 +2,7 @@
 
 ### **MUSIC**
 1. Create a music scriptable object in the prefabs folder under
-scriptable object>>music
+scriptable object>>Music
 
 2. Add this object under the array of scriptable music objects under the audio manager
 
@@ -13,7 +13,7 @@ scriptable object>>music
 ### **REACTIONARY SOUNDS**
 > (UI clicks, Ca-ching sound, fanfares, sound effects)
 
-1. Create a music scriptable object in the prefabs folder under
+1. Create a reaction sound in the prefabs folder under
 scriptable object>>Reactionary
 
 2. Add the SoundProducer script onto the object making the sound
@@ -34,8 +34,8 @@ Every bot part prefab has a BotPartAudio script and the BotPart base script has 
 Every bot part **can hold multiple sounds**. 
 
 
-1. Create a botpartaudio prefabs folder under
-scriptable object>>Reactionary
+1. Create a Part Sound prefabs folder under
+scriptable object>>Bot Part Sound
 
 To call, one must use _botPartAudio.PlaySound(string sound_you_want_to_play);_ to play the sound. 
 You **do not need to put an argument** if there is only one sound.
@@ -45,7 +45,7 @@ The sound is to be loaded as a serialized object of type PartScriptableObject on
 You can also assign a string name to each sound locally onto the BotPart.
 Every sound must be named unless there is only a single sound.
 
-This object will hold the **pitch **and **audio clip**.
+This object will hold the **pitch** and **audio clip**.
 
 Why is the name local and not on the ScriptableObject?
 It's likely that the string references will need to be quickly referenced for testing and implementation.
