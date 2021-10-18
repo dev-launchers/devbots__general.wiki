@@ -53,7 +53,7 @@ You **do not need to put an argument** if there is only one sound.
 
 The sound is to be loaded as a serialized object of type PartScriptableObject onto the BotPartAudio script.
 
-Every sound **must be named** unless there is only a single sound.
+Every sound **must be named with a string** unless there is only a single sound.
 
 This object will hold the **pitch** and **audio clip**.
 
