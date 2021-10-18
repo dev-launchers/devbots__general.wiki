@@ -1,6 +1,6 @@
-HOW TO USE AUDIO SCRIPTS
+# HOW TO USE AUDIO SCRIPTS
 
-MUSIC
+### **MUSIC**
 1. Create a music scriptable object in the prefabs folder under
 scriptable object>>music
 
@@ -8,7 +8,9 @@ scriptable object>>music
 
 3. To call from code, call the function, pass the name of the music as a string
 
-REACTIONARY SOUNDS(UI clicks, Ca-ching sound, fanfares, sound effects)
+### **REACTIONARY SOUNDS**
+(UI clicks, Ca-ching sound, fanfares, sound effects)
+
 1. Create a music scriptable object in the prefabs folder under
 scriptable object>>Reactionary
 
@@ -22,7 +24,7 @@ If you are creating a sound that plays with an animation:
 If you want to create the sound through a UI element:
 	Call the function PlaySound() from the event system
 
-BOT PART SOUNDS
+### **BOT PART SOUNDS**
 Every bot has a BotAudioManager with the audio source.
 
 Every bot part prefab has a BotPartAudio script and the BotPart base script has a reference to this script on the object.
