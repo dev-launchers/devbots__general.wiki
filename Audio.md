@@ -8,7 +8,9 @@ scriptable object>>Music
 
 3. To call from code, call the function, pass the name of the music as a string
 
+
 ***
+
 
 ### **REACTIONARY SOUNDS**
 > (UI clicks, Ca-ching sound, fanfares, sound effects)
@@ -25,6 +27,10 @@ If you are creating a sound that plays with an animation:
 
 If you want to create the sound through a UI element:
 	Call the function PlaySound() from the event system
+
+
+***
+
 
 ### **BOT PART SOUNDS**
 > For any sounds belonging to something that is a part of a bot
