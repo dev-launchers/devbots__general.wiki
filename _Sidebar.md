@@ -29,7 +29,7 @@ Game planning and design information. By designers.<br>
 ## Backend & Blockchain 🌐
 Data systems explained. By programmers.
 <br>
-## UI & UX
+## UI & UX 😊
 Menus, interfaces, and surveys. By designers.
 - [[Game Menu]]
 
