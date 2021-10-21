@@ -27,10 +27,12 @@ Game planning and design information. By designers.<br>
   - [[Mutations]]
   - [[Bot Part Brainstorming]]
 ## Backend & Blockchain 🌐
+Data systems explained. By programmers.
+<br>
 ## UI & UX
 Menus, interfaces, and surveys. By designers.
 - [[Game Menu]]
-Data systems explained. By programmers.<br>
+
 # Brand & Marketing 🤖
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
 - [Brand Book](https://docs.google.com/document/d/1Qo-Z8Wf5e50lH1gIWwphuxi2KKcL0qz3oiJAMrIxcWQ/edit)
