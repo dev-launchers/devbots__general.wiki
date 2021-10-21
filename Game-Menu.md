@@ -28,6 +28,6 @@ Main Menu
   - Button: Back
   - Button: Confirm
 - Settings
-  - WIP
+  - Standard graphics and audio options
 
 Further research is needed to identify additional functionality needed.
