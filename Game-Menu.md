@@ -1,0 +1,31 @@
+## Menu Requirements
+Main Menu
+- Marketplace
+  - View: current DevCoin balance
+  - Lootbox [(Inspiration)](https://ih1.redbubble.net/image.782337527.7800/fposter,small,wall_texture,product,750x1000.u1.jpg)
+    - View: currently selected Lootbox
+    - Button / Menu: Switch to a different Lootbox
+    - Button: Pay / Open / Pull
+      - View: Result display
+      - Button: Back
+      - Button: Pull again
+  - Player Market [(Coming Soon)](https://cdn.shopify.com/s/files/1/2513/3194/products/Starburst_ComingSoon_300x300.png?v=1586370932)
+  - Button: Back
+- Battle
+  - View: Ranking Points
+  - Button: Enter Ranked Match
+  - Button: Enter Casual Match
+  - Button: Back
+- Customize
+  - View: Current Bot
+  - Button: Arrows to Change Current Bot
+  - Tabs: Part Categories
+    - View: Part Info
+      - Important
+        - Name, Image, Rarity, Utility Description
+      - Secondary
+        - Stats, Lore Description
+  - Button: Back
+  - Button: Confirm
+
+Further research is needed to identify additional functionality needed.
