@@ -27,5 +27,7 @@ Main Menu
         - Stats, Lore Description
   - Button: Back
   - Button: Confirm
+- Settings
+  - WIP
 
 Further research is needed to identify additional functionality needed.
