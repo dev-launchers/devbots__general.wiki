@@ -18,6 +18,7 @@
   - Button: Back
 - Battle
   - View: Ranking Points
+  - View: Leaderboard
   - Button: Enter Ranked Match
   - Button: Enter Casual Match
   - Button: Back
