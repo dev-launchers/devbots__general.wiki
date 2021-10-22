@@ -34,6 +34,7 @@
 
 \ BELOW THIS LINE IN DESIGN IN PROGRESS \
 - Social Menu
+  - View: Friends
 - Screen: Entry
 - Screen: Announcements
 - View: News
