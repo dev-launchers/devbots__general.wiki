@@ -31,6 +31,7 @@
   - Button: Confirm
 - Settings
   - Standard graphics and audio options
+
 \ BELOW THIS LINE IN DESIGN IN PROGRESS \
 - Social Menu
 - Screen: Entry
