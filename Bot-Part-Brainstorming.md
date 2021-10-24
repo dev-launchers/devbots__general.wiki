@@ -1,1 +1,0 @@
-## [Document with ideation for bot parts](https://docs.google.com/document/d/1bB2_T3Un2mVFrFyIFW7O_Pd29ab7l3wesnKj-A6N1dY/edit#heading=h.xm9vdbn83nz4)
