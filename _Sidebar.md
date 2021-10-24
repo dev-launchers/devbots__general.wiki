@@ -25,7 +25,7 @@ Game planning and design information. By designers.<br>
 - Bot Part
   - [[Bot Part Compendium]]
   - [[Mutations]]
-  - [[Bot Part Brainstorming]]
+  - [[Bot Part Ideas]]
 ## Backend & Blockchain 🌐
 Data systems explained. By programmers.
 <br>
