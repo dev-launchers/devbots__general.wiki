@@ -1,7 +1,6 @@
 ## [[Home|home]]
 # Start Here 🎯
 - [[General Contribution Guide|General Contribution]]
-- [[User Stories]]
 <br><br>
 For Developers
   - [[Code Contribution Guide|Code Contribution]]
