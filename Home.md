@@ -11,10 +11,5 @@ For new members, take a look at **Start Here 🎯**.
  
 If you see any errors, please [create an issue](https://github.com/dev-launchers/devbots__general/issues)!
 
-# Resources
-[Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)
-[[Website]] (https://devlaunchers.com/c/devbots/)
-[OUTDATED Design Doc](https://docs.google.com/document/d/1tsXx9D7I1wqGmEUUq0oJGUZ--iy6KbLGce7hpL9jQK8/edit)
-[OUTDATED Specs Doc](https://docs.google.com/document/d/1w79WVkIEavyG2-RlFZs4mJmEEloNjyt1V5El7KhWvlU/edit)
 # Follow our Socials! 
 ### (On the way!)
