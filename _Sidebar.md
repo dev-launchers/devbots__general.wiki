@@ -19,6 +19,7 @@ Game code explained. By programmers.<br>
   - Side Parts
   - Bottom Parts
 - [[Bot Core]]
+- [[Audio]]
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
 - Bot Part
