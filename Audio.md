@@ -53,12 +53,6 @@ You **do not need to put an argument** if there is only one sound.
 
 The sound is to be loaded as a serialized object of type PartScriptableObject onto the BotPartAudio script.
 
-Every sound **must be named with a string** unless there is only a single sound.
+Every sound scriptable object **must be named with a string**.
 
 This object will hold the **pitch** and **audio clip**.
-
-Why is the name local and not on the ScriptableObject?
-It's likely that the string references will need to be quickly referenced for testing and implementation.
-When dealing with large lists of scriptable objects, it might prove tedious to move around this list
-in order to find the sound you want and the accompanying string.
-This also allows one to assign strings in the serializable field to whatever one wants.
