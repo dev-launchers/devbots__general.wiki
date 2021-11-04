@@ -1,4 +1,4 @@
-Home Page
+### Home Page
 - Learn More [Can be dropdown, individual nav bar items, optionals]
   - Join Our Discord to Ask & Learn!
   - FAQ
