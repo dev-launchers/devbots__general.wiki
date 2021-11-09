@@ -1,5 +1,6 @@
 ## Menu Requirements
 [Current Wireframes (Needs Update)](https://xd.adobe.com/view/0358cd8d-10b1-48f3-8f5b-66a3c583204b-560b/)
+[Information Architecture](https://www.figma.com/file/X8IAK4hMrWFkmZ64nj3DES/DevBots-Game-IA)
 
 ### Main Menu
   - View: current DevCoin balance
