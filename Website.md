@@ -9,7 +9,7 @@
 
 - Socials Links
 
-[Information Architecture](https://www.figma.com/file/IxboE4iOSnizC2ZUrt1L4i/DevBots-Website-IA)
+[Information Architecture / sitemap](https://www.figma.com/file/IxboE4iOSnizC2ZUrt1L4i/DevBots-Website-IA)
 
 [Designs](https://www.figma.com/file/U7BDiG7Nbc1jpMsH0sTVeN/DevBot-Palette?node-id=0%3A1)
 
