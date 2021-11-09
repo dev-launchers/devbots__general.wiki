@@ -33,7 +33,6 @@ Data systems explained. By programmers.
 Menus, interfaces, and surveys. By designers.
 - [[Website]]
 - [[Game Menu]]
-  - [Information Architecture](https://www.figma.com/file/X8IAK4hMrWFkmZ64nj3DES/DevBots-Game-IA)
 
 # Brand & Marketing 🤖
 - [Marketing Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit)
