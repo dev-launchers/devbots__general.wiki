@@ -7,7 +7,7 @@ Whenever you contribute new content to the project, please create documentation 
 For new members, take a look at **Start Here 🎯**.
 - Start with our [[General Contribution Guide|General Contribution]].
 - For developers, please read our [[Code Contribution Guide|Code Contribution]] as well.
-- If there are any questions, please let us know so we help you out and improve our guide!
+- If there are any questions, please let us know so we help you and improve our guide!
  
 If you see any errors, please [create an issue](https://github.com/dev-launchers/devbots__general/issues)!
 
