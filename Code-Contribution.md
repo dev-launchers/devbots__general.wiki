@@ -74,29 +74,30 @@ Please take a quick look through them and refer back when questions occur!
         - Or, something is missing or confusing
 
 ## [ADVANCED] Reviewing Pull Requests
-- Once you're feeling confident on the project, you can help keep our main branch up the date with the latest additions.
+Once you're feeling confident on the project, and have demonstrated many examples of responsibility and clean code, you can help keep our main branch up the date with the latest additions!
+
+*Reviewing other Devs' code can be a great way to improve your skills, and your generosity is invaluable to the project*
 - **[Required reading if you're new to merging](https://git-scm.com/docs/git-merge)**
-    - Reviewing other Devs' code can be a great way to improve your skills, and your generosity is invaluable to the project
-    - To review and approve a PR, first click into the PR on GitHub
-      - Read the PR comments to familiarize yourself with the intended changes
-      - Check out "Files changed" and make sure nothing is breaking code conventions or has other errors
-    - Then, test their code out: switch to their branch and merge in main (This is purely local)
-    - ```bash
-      git checkout main
-      git pull
-      git checkout "branch-name"
-      git pull
-      git merge main
-      ```
-    - At this stage you _**DO NOT!**_ want to commit or push, you're simply testing the merge locally.
-    - Next, you'll need to sort out any merge conflicts. These can be handled through VS Code.
-       - If the conflicts are trivial, such as the branch missing minor changes, simply make a choice in VS Code and push the new changes to the branch.
-       - If the conflicts are complex, ask the feature creator what their intention is, and use your best judgement or ask in Discord if they're unsure.
-       - Now, test the feature out! Make sure the game runs and passes our [[tests|testing]]. 
-       - If everything looks good, push the any changes and submit an approval on GitHub. You can now merge the branch.
-    - (And remember, a local hard reset can save you in a pinch.)
-    - ```bash
-      git fetch origin
-      git reset --hard origin/main
-      ```
+- To review and approve a PR, first click into the PR on GitHub
+  - Read the PR comments to familiarize yourself with the intended changes
+  - Check out "Files changed" and make sure nothing is breaking code conventions or has other errors
+- Then, test their code out: switch to their branch and merge in main (This is purely local)
+- ```bash
+  git checkout main
+  git pull
+  git checkout "branch-name"
+  git pull
+  git merge main
+  ```
+- At this stage you _**DO NOT!**_ want to commit or push, you're simply testing the merge locally.
+- Next, you'll need to sort out any merge conflicts. These can be handled through VS Code.
+   - If the conflicts are trivial, such as the branch missing minor changes, simply make a choice in VS Code and push the new changes to the branch.
+   - If the conflicts are complex, ask the feature creator what their intention is, and use your best judgement or ask in Discord if they're unsure.
+   - Now, test the feature out! Make sure the game runs and passes our [[tests|testing]]. 
+   - If everything looks good, push the any changes and submit an approval on GitHub. You can now merge the branch.
+ - (And remember, a local hard reset can save you in a pinch.)
+- ```bash
+  git fetch origin
+  git reset --hard origin/main
+  ```
 *Template credit: [Enjoy2Live](https://github.com/Enjoy2Live)*
