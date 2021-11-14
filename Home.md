@@ -9,7 +9,7 @@ For new members, take a look at **Start Here 🎯**.
 - For developers, please read our [[Code Contribution Guide|Code Contribution]] as well.
 - If there are any questions, please let us know so we help you and improve our guide!
  
-If you see any errors, please [create an issue](https://github.com/dev-launchers/devbots__general/issues)!
+If you see any errors, please [create an issue](https://github.com/dev-launchers/devbots__general/issues) and let us know!
 
 # Follow our Socials! 
 ### (On the way!)
