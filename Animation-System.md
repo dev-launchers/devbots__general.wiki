@@ -1,0 +1,1 @@
+Animations are at: https://github.com/dev-launchers/devbots__general/tree/Bot-Parts/art/Animation%20Sprite%20Sheet
