@@ -38,9 +38,9 @@ Remember that an ability script is only complete once it has a CreateAssetMenu h
 It is recommended to put abilities under subsections when putting them as menu items. 
 Currently, the subfiles are 
 
-Ability objects
-  Movement Abilities
-  Attack Abilities
+* Ability objects
+* * Movement Abilities
+* * Attack Abilities
 
 
 
