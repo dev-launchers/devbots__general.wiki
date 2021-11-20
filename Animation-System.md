@@ -5,10 +5,11 @@ The animation system utilizes Animator override controllers. Please familiarise 
 
 ## Bot part animations
 Steps:
-1. Ensure the bot part has been created and has animations for it
-2. Create an animation override controller for the bot part under the bot part's animation folder in anim. Allot the BaseBotAnimator controller component in the Controller slot.
-3. Create the required animation clips under the bot part's animation folder in anim
-4. Allot the clips to each state
+1. Apply an animator component on the bot part.
+2. Ensure the bot part has been created and has animations for it. 
+3. Create an animation override controller for the bot part under the bot part's animation folder in anim. Allot the BaseBotAnimator controller component in the Controller slot.
+4. Create the required animation clips under the bot part's animation folder in anim
+5. Allot the clips to each state
 
 The animation controller has the following states:
 1. Active
