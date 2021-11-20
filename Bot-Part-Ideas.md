@@ -21,17 +21,20 @@ Slot: Top or Side or Back
 ```
 ```
 Name: Gumball Launcher
-Effect: On cooldown, fire a gumball which creates a sticky surface on contact, slowing bots. (Like minedropper? Or just on hit?)
+Effect: On cooldown, fire a gumball which creates a sticky surface on contact, slowing bots.
+(Like minedropper? Or just on hit?)
 Slot: Top or Side or Back
 ```
 ```
 Name: Defense Manipulator
-Effect: On cooldown, spawns a forcefield around the bot, protecting it from a single attack. Cooldown starts after pop.
+Effect: On cooldown, spawns a forcefield around the bot, protecting it from a single attack.
+Cooldown starts after pop.
 Slot: Top or Side or Back or Bottom
 ```
 ```
 Name: Siren Song
-Effect: On cooldown, bot begins singing, which restores its HP over time. Upon taking damage, bot stops singing and cooldown begins.
+Effect: On cooldown, bot begins singing, which restores its HP over time. Upon taking damage,
+bot stops singing and cooldown begins.
 ```
 ```
 Name: Boxing Gloves "Flurry of Punches"
