@@ -26,7 +26,7 @@ You can allot whatever animations you like in each of these states and even repe
 Remember to collect all animators and animations under each bot part folder for easy editing and access. The base animation and controller and base states are located under Anim/BotAnimations/Base
 
 
-##State control
+## State control
 The animation states are controlled by the _BotAbilityHolder_ script. A change occurs when the _Has Animation_ bool has been checked to true. 
 
 1. The active time of the bot ability will no longer be based on the scriptable object, it will be based on the animation clip time of active ability state. 
