@@ -19,5 +19,8 @@ The animation controller has the following states:
 5. TransitionToCooldown
 (Look at the state graph for more information on the states)
 
+## Filing convention
+Remember to collect all animators and animations under each bot part folder for easy editing and access. The base animation and controller and base states are located under Anim/BotAnimations/Base
+
 You can allot whatever animations you like in each of these states and even repeat animations across states if required.
 
