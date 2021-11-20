@@ -1,1 +1,22 @@
+# Animation system implementation
 Animations are at: https://github.com/dev-launchers/devbots__general/tree/Bot-Parts/art/Animation%20Sprite%20Sheet
+
+The animation system utilizes Animator override controllers. Please familiarise yourself with it before approaching any animation.
+
+## Bot part animations
+Steps:
+1. Ensure the bot part has been created and has animations for it
+2. Create an animation override controller for the bot part under the bot part's animation folder in anim. Allot the BaseBotAnimator controller component in the Controller slot.
+3. Create the required animation clips under the bot part's animation folder in anim
+4. Allot the clips to each state
+
+The animation controller has the following states:
+1. Active
+2. Cooldown
+3. Idle
+4. TransitionToActive
+5. TransitionToCooldown
+(Look at the state graph for more information on the states)
+
+You can allot whatever animations you like in each of these states and even repeat animations across states if required.
+
