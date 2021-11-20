@@ -20,6 +20,7 @@ Game code explained. By programmers.<br>
   - Bottom Parts
 - [[Bot Core]]
 - [[Audio]]
+- [[Animation System]]
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
 - Bot Part
@@ -48,4 +49,3 @@ Test Development. By programmers.<br>
 - [[Bot Part Modes]]
 - [[Bot Part Actions Modularity]]
 - [[Demo]]
-- [[Animation System]]
