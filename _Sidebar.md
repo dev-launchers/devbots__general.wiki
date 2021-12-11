@@ -53,3 +53,4 @@ Test Development. By programmers.<br>
 - [[Intro to Blockchain]]
 - [[Leaderboard]]
 - [[Bot Part Logic Test]]
+- [[Bot Controller]]
