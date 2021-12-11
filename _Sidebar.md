@@ -52,4 +52,4 @@ Test Development. By programmers.<br>
 - [[Unity for Designers]]
 - [[Intro to Blockchain]]
 - [[Leaderboard]]
-- [[Bot Part Logic Test]
+- [[Bot Part Logic Test]]
