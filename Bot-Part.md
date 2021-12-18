@@ -1,1 +1,1 @@
-This section is meant for bot parts. After creating a bot part, add an explanation of its working here. 
+This section is meant for bot parts. After creating a bot part, add an explanation of its working here. Refer to [this](https://github.com/dev-launchers/devbots__general/wiki/Bot-Part-Actions-Modularity) to find out how bot parts work and how one can create a new bot part.
