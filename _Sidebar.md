@@ -18,6 +18,7 @@ Game code explained. By programmers.<br>
   - Back Parts
   - Side Parts
   - Bottom Parts
+- [[Bot Part Actions Modularity]]
 - [[Bot Core]]
 - [[Audio]]
 - [[Animation System]]
