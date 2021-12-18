@@ -1,0 +1,1 @@
+This section is meant for bot parts. After creating a bot part, add an explanation of its working here. 
