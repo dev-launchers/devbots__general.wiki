@@ -17,7 +17,7 @@ Assets can be imported and exported in multiple ways, either as single files, mu
 It is important to ensure assets are placed in the correct folder. Please familiarise yourself with the already existing project folders.  
 
 ## The Canvas(for UI/UX)
-The Unity Canvas is used for displaying UI elements onto the screen. This can vary from buttons to dropdowns to scrollbars and other kinds of useful functionality. The following videos serve to provide a light introduction to using the editor as a UI/UX designer. 0 coding knowledge is necessary. It is recommended to read beyond these sources for a better understanding as well as to test things yourself in the editor for more hands-on experience.
+The Unity Canvas is used for displaying UI elements onto the screen. This can vary from buttons to dropdowns to scrollbars and other kinds of useful functionality. The following videos serve to provide a light introduction to using the editor as a UI/UX designer. 0 coding knowledge is necessary. It is recommended to read beyond these sources for a better understanding as well as to test things yourself in the editor for a more hands-on experience.
 
 
 [Tutorial from Unity Youtube Channel](https://www.youtube.com/watch?v=OD-p1eMsyrU)
