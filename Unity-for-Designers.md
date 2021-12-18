@@ -10,7 +10,10 @@ _Please add any helpful resources for learning how to use Unity as an artist or 
 - 
 
 ## The Canvas(for UI/UX)
-The Unity Canvas is used 
+The Unity Canvas is used for displaying UI elements onto the screen. This can vary from buttons to dropdowns to scrollbars and other kinds of useful functionality. The following videos serve to provide a light introduction to using the editor as a UI/UX designer. 0 coding knowledge is necessary. It is recommended to read beyond these sources for a better understanding as well as to test things yourself in the editor for more hands-on experience.
+
+
+[Tutorial from Unity Youtube Channel](https://www.youtube.com/watch?v=OD-p1eMsyrU)
 
 An explanation of canvas elements: [Video](https://www.youtube.com/watch?v=WG6wWctpvE8&t=616s)
 
