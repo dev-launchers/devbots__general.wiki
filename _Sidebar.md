@@ -20,7 +20,7 @@ Game code explained. By programmers.<br>
   - Bottom Parts
 - [[Bot Part Actions Modularity]]
 - [[Bot Core]]
-- [[Audio]]
+- [[Audio System]]
 - [[Animation System]]
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
