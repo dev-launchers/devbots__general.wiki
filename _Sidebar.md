@@ -22,6 +22,7 @@ Game code explained. By programmers.<br>
 - [[Bot Core]]
 - [[Audio System]]
 - [[Animation System]]
+  - [[Collision Controller]]
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
 - Bot Part
