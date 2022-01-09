@@ -23,6 +23,8 @@ Game code explained. By programmers.<br>
 - [[Audio System]]
 - [[Animation System]]
   - [[Collision Controller]]
+    - [[How to add Hitbox to BotPart]]
+
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
 - Bot Part
@@ -56,3 +58,4 @@ Test Development. By programmers.<br>
 - [[Bot Part Logic Test]]
 - [[Bot Controller]]
 - [[Collision Controller]]
+  - [[How to add Hitbox to Botpart]]
