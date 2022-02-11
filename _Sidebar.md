@@ -9,6 +9,7 @@ For Developers
 Organizational resources for working on the project.<br>
 - [Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
 - [Task Board](https://github.com/dev-launchers/devbots__general/projects/2)
+- [Market Plan](https://docs.google.com/document/d/1AVFvVx60W04a8IoXRw11qRVStXYkOOTOUoUS6GToRsI/edit?usp=sharing)
 # Game 🎮
 Comprehensive information for all game topics.<br>
 ## Gameplay Systems 🕹️
