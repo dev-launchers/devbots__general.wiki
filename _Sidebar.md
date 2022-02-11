@@ -28,6 +28,7 @@ Game code explained. By programmers.<br>
 
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
+- [Living Document](https://docs.google.com/document/d/1tsXx9D7I1wqGmEUUq0oJGUZ--iy6KbLGce7hpL9jQK8/edit?usp=sharing)
 - Bot Part
   - [[Bot Part Compendium]]
   - [[Mutations]]
