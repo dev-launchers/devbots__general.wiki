@@ -1,6 +1,7 @@
 ## [[Home|home]]
 # Start Here 🎯
 - [[General Contribution Guide|General Contribution]]
+- [Team Member's Guide](https://docs.google.com/presentation/d/1XtXfL0LJuxi5CNE9v0QxIXrVOuZGWIFgHI1G2urg_WI/edit?usp=sharing)
 <br><br>
 For Developers
   - [[Code Contribution Guide|Code Contribution]]
