@@ -4,7 +4,7 @@
 <br><br>
 For Developers
   - [[Code Contribution Guide|Code Contribution]]
-  - [[Scrum Guide||Scrum Guide]]
+  - [[Scrum Guide|Scrum Guide]]
 # Management 📝
 Organizational resources for working on the project.<br>
 - [Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
