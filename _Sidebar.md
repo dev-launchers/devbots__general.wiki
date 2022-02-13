@@ -10,6 +10,12 @@ For Developers
 Organizational resources for working on the project.<br>
 - [Roadmap](https://trello.com/b/UKhTe9cP/devbots-roadmap)<br>
 - [Task Board](https://github.com/dev-launchers/devbots__general/projects/2)
+<details>
+<summary>[Scrum Notes]</summary>
+<br>
+<li><a href="https://github.com/dev-launchers/devbots__general/wiki/Scrum-Notes---2-13-2022">Scrum Notes - 2-13-2022</a></li>
+</details>
+
 
 # Game 🎮
 Comprehensive information for all game topics.<br>
