@@ -15,4 +15,4 @@
 
 [Main Site](http://devbotsgame.com)
 
-[Dev Launchers Subsite](https://devlaunchers.com/c/devbots/)
+[Dev Launchers Subsite](https://devlaunchers.org/c/devbots/)
