@@ -49,6 +49,23 @@ public class HitEffect : ScriptableObject
 }
 ```
 
+One has the option to write their own effects by creating a new script, inheriting from this class and overriding the PerformEffect function with their own code based on what kind of effect they would like to create. Note that one is not limited to only accessing the variables of a GameObject class but can also use GetComponent<>() to obtain other components which belong on all bot cores. 
+
+This allows for easy implementation of various effects for different kinds of bot parts and their collisions.
+
+Here is an example of basic damage being implemented within an effect
+```C#
+public class HitEffectDamage : HitEffect
+{
+    [SerializeField] private int damage;
+    public override void PerformEffect(GameObject hurtBot)
+    {
+        base.PerformEffect(hurtBot);
+        hurtBot.GetComponent<BotController>().TakeDamage(damage);
+    }
+}
+```
+
 
 
 
