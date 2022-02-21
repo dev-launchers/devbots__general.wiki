@@ -82,4 +82,4 @@ Hurtboxes work on the same premise.
 
 
 ## Note
-These scripts can be inherited if necessary to provide extendable attributes. For now, these scripts have been written for **damage-dealing** purposes in mind and do not perform any more extended functionality. We intend to expand on them in later iterations.
+These scripts can be inherited if necessary to provide extendable attributes. For now, these scripts have been written for **player-bot-effect** purposes in mind and do not perform any more extended functionality. We intend to expand on them in later iterations.
