@@ -6,10 +6,10 @@ For example, we may want to implement things like pushing effects, slowdown effe
 
 We use a hurtbox and hitbox to achieve this.
 
-# Basic Questions
+# Basic Introduction
 
 ## What is a hurtbox?
-A hurtbox is the collider/object that belongs to the object **to be hit**. This means all player game objects and destructible objects will have a hurtbox.
+A hurtbox is the collider/object that belongs to the object **to be hit**. This means all player game objects will have a hurtbox.
 
 In our project, the hurtbox is **implemented as a gameobject.** It can be simply applied as a child to **the thing that needs to be hurt. **
 For example, a player bot would simply need one HurtBox Object as a child and that will handle all collisions for it. 
@@ -20,7 +20,7 @@ The game object would require the following components
 2. A Hurtbox script
 3. A 2D Box collider
 
-Note: Our Hitbox script has a RequireComponent header. If one simply drags and drops it onto a gameobject, it will be added with the necessary components automatically. One would only need to put entries into the variable fields.
+Note: Our Hurtbox script has a RequireComponent header. If one simply drags and drops it onto a gameobject, it will be added with the necessary components automatically. One would only need to put entries into the variable fields.
 
 ## What is a hitbox?
 In our project, the hitbox is **implemented as a gameobject.** It can be simply applied as a child to **the thing that needs to perform the hurting. **
@@ -33,6 +33,23 @@ The game object would require the following components
 3. A 2D Box collider
 
 Note: Our Hitbox script has a RequireComponent header. If one simply drags and drops it onto a gameobject, it will be added with the necessary components automatically. One would only need to put entries into the variable fields.
+
+## What's an effect?
+An Effect is a ScriptableObject written for the easy creation of collision based effects for devbots. Hitboxes can hold a list of effects and pass them all into a hurtbox when they collide. Accordingly, all effects will then be passed into the player and their code will be executed. 
+
+There exists a base class 
+
+`public class HitEffect : ScriptableObject
+{
+    public virtual void PerformEffect(GameObject hurtBot)
+    {
+        Debug.Log("effect produced");
+    }
+}`
+
+
+
+
 
 ## Note
 These scripts can be inherited if necessary to provide extendable attributes. For now, these scripts have been written for **damage-dealing** purposes in mind and do not perform any more extended functionality. We intend to expand on them in later iterations.
