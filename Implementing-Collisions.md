@@ -67,7 +67,7 @@ public class HitEffectDamage : HitEffect
 ```
 # Bringing it all together
 
-Once you've understood the functions and methods of implementation, one will have to know what they want to make in order to implement collisions. A simple rule of thumb is that **damage dealers** have a hitbox as a child and **damage takers** have a hurtbox as a child.
+Once you've understood the functions and methods of implementation, one will have to know what they want to make in order to usethe right scripts for collisions. A simple rule of thumb is that **damage dealers** have a hitbox as a child and **damage takers** have a hurtbox as a child.
 
 The boxes can also be implemented on parent gameobjects, it is only preferred to have them separately as children for debugging and easier editing purposes. 
 
