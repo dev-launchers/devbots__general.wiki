@@ -65,9 +65,18 @@ public class HitEffectDamage : HitEffect
     }
 }
 ```
+# Bringing it all together
+
+Once you've understood the functions and methods of implementation, one will have to know what they want to make in order to implement collisions. A simple rule of thumb is that **damage dealers** have a hitbox as a child and **damage takers** have a hurtbox as a child.
+
+The boxes can also be implemented on parent gameobjects, it is only preferred to have them separately as children for debugging and easier editing purposes. 
 
 
+## Implementing with animations
 
+To create animation based collisions for hitboxes, turn on the collider component allocated to the box on the frames in which it will perform an attack and turn it off during frames it is not going to attack anything. 
+
+Hurtboxes work on the same premise.
 
 
 ## Note
