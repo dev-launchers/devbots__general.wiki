@@ -1,3 +1,5 @@
+**IMPORTANT: THIS IS THE CURRENT COLLISIONS SYSTEM WE ARE USING**
+
 The DevBots collision system is currently a simple hit-hurt box system that detects collisions using in-built Unity colliders.
 
 The purpose of the collision system is to handle interactions between different game objects(notably different bot parts) on different things in the scene
