@@ -39,13 +39,14 @@ An Effect is a ScriptableObject written for the easy creation of collision based
 
 There exists a base class 
 
-C#```public class HitEffect : ScriptableObject
+```C#
+public class HitEffect : ScriptableObject
 {
     public virtual void PerformEffect(GameObject hurtBot)
     {
         Debug.Log("effect produced");
     }
-}```C#
+}```
 
 
 
