@@ -31,9 +31,9 @@ Game code explained. By programmers.<br>
 - [[Bot Core]]
 - [[Audio System]]
 - [[Animation System]]
-  - [[Collision Controller]]
-    - [[How to add Hitboxes]]
-
+- [[Collision Controller]]
+  - [[How to add Hitboxes]]
+  - [[Implementing Collisions]]
 ## Game Design 🎲
 Game planning and design information. By designers.<br>
 - [Living Document](https://docs.google.com/document/d/1tsXx9D7I1wqGmEUUq0oJGUZ--iy6KbLGce7hpL9jQK8/edit?usp=sharing)
