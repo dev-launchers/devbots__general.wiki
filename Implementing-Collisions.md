@@ -37,7 +37,7 @@ Note: Our Hitbox script has a RequireComponent header. If one simply drags and d
 ## What's an effect?
 An Effect is a ScriptableObject written for the easy creation of collision based effects for devbots. Hitboxes can hold a list of effects and pass them all into a hurtbox when they collide. Accordingly, all effects will then be passed into the player and their code will be executed. 
 
-There exists a base class 
+Here is the base class 
 
 ```C#
 public class HitEffect : ScriptableObject
