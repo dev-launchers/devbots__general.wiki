@@ -36,7 +36,7 @@ The game object would require the following components
 
 Note: Our Hitbox script has a RequireComponent header. If one simply drags and drops it onto a gameobject, it will be added with the necessary components automatically. One would only need to put entries into the variable fields.
 
-## What's an effect?
+## What is an effect?
 An Effect is a ScriptableObject written for the easy creation of collision based effects for devbots. Hitboxes can hold a list of effects and pass them all into a hurtbox when they collide. Accordingly, all effects will then be passed into the player and their code will be executed. 
 
 Here is the base class 
