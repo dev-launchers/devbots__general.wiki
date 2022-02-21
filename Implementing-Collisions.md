@@ -46,7 +46,7 @@ public class HitEffect : ScriptableObject
     {
         Debug.Log("effect produced");
     }
-}```
+}
 
 
 
