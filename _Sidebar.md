@@ -70,6 +70,7 @@ Test Development. By programmers.<br>
 
 # MVP
 - [Devbots Game MVP](https://drive.google.com/file/d/1-2k8eDSVxH5ocLKyrjQxwqYdZcZRtryw/view?usp=sharing)
+- [[Instructions]]
 
 # WIP 👷
 - [[Unity Getting Started|Unity]]
