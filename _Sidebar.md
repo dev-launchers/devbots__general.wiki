@@ -75,7 +75,6 @@ Test Development. By programmers.<br>
 # WIP 👷
 - [[Unity Getting Started|Unity]]
 - [[Bot Part Modes]]
-- [[Demo]]
 - [[Unity for Designers]]
 - [[Intro to Blockchain]]
 - [[Leaderboard]]
